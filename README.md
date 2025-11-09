@@ -55,3 +55,12 @@ VITE_API_URL=http://localhost:5000
 - レビュー・評価機能
 - 通知機能
 
+## デプロイ
+
+Hostingerでのデプロイ手順については、[DEPLOY.md](./DEPLOY.md)を参照してください。
+
+## ドキュメント
+
+- [セットアップガイド](./SETUP.md) - ローカル開発環境のセットアップ
+- [デプロイガイド](./DEPLOY.md) - Hostingerへのデプロイ手順
+
